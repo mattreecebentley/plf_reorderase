@@ -32,6 +32,7 @@
 
 
 #include <algorithm> // std::copy, std::find_if
+#include <functional> // std::equal_to
 #include <iterator> // std::move_iterator, std::random_access_iterator_tag
 #include <memory> // std::to_address
 #include <deque>
@@ -551,6 +552,7 @@ PLF_CONSTFUNC typename container_type::size_type reorderase_all(container_type &
 
 #ifdef PLF_REORDERASE_DEFINES
 	#include "plf_tools_undef.h"
+	#undef PLF_REORDERASE_DEFINES
 #endif
 
 #endif // PLF_REORDERASE
